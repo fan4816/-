@@ -516,7 +516,7 @@ class TankBattle {
       if (moved) {
         const dx = DX[this.player.dir] * this.player.speed;
         const dy = DY[this.player.dir] * this.player.speed;
-        if (this.canMove(this.player, dx, dy, null)) {
+        if (this.canMove(this.player, dx, dy, this.player)) {
           this.player.x += dx;
           this.player.y += dy;
         }
